@@ -19,7 +19,6 @@ Olá! Eu sou a Ana Catharina, estudante de tecnologia apaixonada por aprender na
 
 - 🌱 Estudando agora: Programação Orientada a Objetos (POO) em Python
 - 🎮 Projeto de jogos em Python
-- 💅 Primeiro site para cliente real: site da MC Beauty, nail designer
 - 💼 Buscando estágio em tecnologia: dados, desenvolvimento e TI
 
 ---
@@ -59,7 +58,6 @@ Olá! Eu sou a Ana Catharina, estudante de tecnologia apaixonada por aprender na
 
 ## 💖 Projetos em destaque
 
-- **Site MC Beauty** — primeiro site feito para uma cliente real, com HTML, CSS e JavaScript.
 - **Projeto de jogos em Python** — projeto da disciplina de POO.
 
 ---
