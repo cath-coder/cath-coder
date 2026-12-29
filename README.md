@@ -81,7 +81,7 @@ Olá! Eu sou a Ana Catharina, estudante de Inteligência Artificial no PIT, apre
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana_Catharina-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anacatharina)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana_Catharina-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-catharina-004039302/)
 [![Gmail](https://img.shields.io/badge/Gmail-anacatharinacarvalho32@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anacatharinacarvalho32@gmail.com)
 
 </div>
