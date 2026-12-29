@@ -2,7 +2,7 @@
 
 <img src="My Melody transparente.png" width="140" alt="My Melody">
 
-# Olá, eu sou a Cath! 👋💖🎀
+# Olá, eu sou a Cath! 💖
 
 ### Estudante de Inteligência Artificial • Cibersegurança • Ciência de Dados
 
