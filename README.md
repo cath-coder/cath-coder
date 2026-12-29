@@ -19,6 +19,7 @@ Olá! Eu sou a Ana Catharina, estudante de tecnologia apaixonada por aprender na
 
 - 🌱 Estudando agora: Programação Orientada a Objetos (POO) em Python
 - 🎮 Projeto de jogos em Python
+- 💅 Primeiro site para cliente real: site da MC Beauty, nail designer
 - 💼 Buscando estágio em tecnologia: dados, desenvolvimento e TI
 
 ---
@@ -48,9 +49,9 @@ Olá! Eu sou a Ana Catharina, estudante de tecnologia apaixonada por aprender na
 
 <div align="center">
 
-![Estatísticas do GitHub de Cath](https://github-readme-stats.vercel.app/api?username=cath-coder&show_icons=true&theme=radical&count_private=true)
+![Estatísticas do GitHub de Cath](https://github-stats-extended.vercel.app/api?username=cath-coder&show_icons=true&theme=radical&count_private=true)
 
-![Tecnologias mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=cath-coder&layout=compact&theme=radical)
+![Tecnologias mais usadas](https://github-stats-extended.vercel.app/api/top-langs/?username=cath-coder&layout=compact&theme=radical)
 
 </div>
 
@@ -58,7 +59,18 @@ Olá! Eu sou a Ana Catharina, estudante de tecnologia apaixonada por aprender na
 
 ## 💖 Projetos em destaque
 
+- **WebAI Materials** — projeto acadêmico de Desenvolvimento Web no Bacharelado em IA do PIT. Site com cadernos de estudo sobre IA, interface moderna, acessível e responsiva. Minha contribuição (Módulo 2): identidade visual e Dark/Light Mode, layout em CSS Grid e Flexbox, modais de aquisição com WhatsApp e assistente virtual lateral. Tech stack: HTML5, CSS3, JavaScript e API do Claude. [Repositório no GitHub](https://lnkd.in/e3exTiFC)
+- **Locadora Blockbuster — Python** — projeto da disciplina de Algoritmos e Programação, 1º período do Bacharelado em IA do PIT. Sistema de gerenciamento de locadora de filmes com CRUD completo de filmes, clientes, aluguéis e vendas, e persistência em JSON. Feito em equipe com Enio Jones Porto e Wellison Samuel. [Repositório no GitHub](https://github.com/eniojones/BlockBuster-PIT)
+- **Algoritmos Python — PIT** — exercícios e projetos em Python feitos no Google Colab: comandos de decisão, ordenação, controle de estoque com POO, jogo de caverna em texto, pesquisa eleitoral, simulador de investimentos e sistema de biblioteca com POO. [Repositório no GitHub](https://github.com/cath-coder/algoritmos-python-pit)
+- **Site MC Beauty** — primeiro site feito para uma cliente real, com HTML, CSS e JavaScript.
 - **Projeto de jogos em Python** — projeto da disciplina de POO.
+
+---
+
+## 🏅 Certificados
+
+- **Introduction to Cybersecurity — Cisco Networking Academy** — primeiro certificado oficial dela, emitido pela Cisco.
+- **Minicurso SQL na Prática: Fazendo Perguntas aos Dados — PIT** — 6 horas, presencial, em 04/11/2026, em Teresina.
 
 ---
 
