@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="my-melody.png" width="140" alt="My Melody">
+<img src="My Melody transparente.png" width="140" alt="My Melody">
 
 # Olá, eu sou a Cath! 👋💖🎀
 
