@@ -1,6 +1,8 @@
 <div align="center">
 
-# Olá, eu sou a Cath! 👋💖
+<img src="my-melody.jpeg" width="140" alt="My Melody">
+
+# Olá, eu sou a Cath! 👋💖🎀
 
 ### Estudante de Inteligência Artificial • Cibersegurança • Ciência de Dados
 
@@ -15,12 +17,12 @@
 
 ## ✨ Sobre mim
 
-Olá! Eu sou a Ana Catharina, estudante de tecnologia apaixonada por aprender na prática. Estou construindo meus primeiros projetos com Python, jogos e desenvolvimento web, e buscando meu primeiro estágio em tecnologia. 💖
+Olá! Eu sou a Ana Catharina, estudante de Inteligência Artificial no PIT, aprendendo na prática com Python, projetos e desenvolvimento web. 💖
 
-- 🌱 Estudando agora: Programação Orientada a Objetos (POO) em Python
-- 🎮 Projeto de jogos em Python
-- 💅 Primeiro site para cliente real: site da MC Beauty, nail designer
-- 💼 Buscando estágio em tecnologia: dados, desenvolvimento e TI
+- 🎓 Bacharelado em Inteligência Artificial no PIT — 2º período
+- 🐍 Python na prática: POO, jogos e sistemas
+- 💻 Projetos: WebAI Materials, Locadora Blockbuster e site da MC Beauty
+- 💼 Buscando meu primeiro estágio em tecnologia
 
 ---
 
@@ -71,6 +73,7 @@ Olá! Eu sou a Ana Catharina, estudante de tecnologia apaixonada por aprender na
 
 - **Introduction to Cybersecurity — Cisco Networking Academy** — primeiro certificado oficial dela, emitido pela Cisco.
 - **Minicurso SQL na Prática: Fazendo Perguntas aos Dados — PIT** — 6 horas, presencial, em 04/11/2026, em Teresina.
+- **Introdução a Python — PC.delas, IFPI** — projeto de introdução a Python só para garotas.
 
 ---
 
