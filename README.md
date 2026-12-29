@@ -6,7 +6,7 @@
 
 ### Estudante de Inteligência Artificial • Cibersegurança • Ciência de Dados
 
-🎓 Bacharelado em Inteligência Artificial no PIT — 2º período
+🎓 Bacharelado em Inteligência Artificial no PIT — 3º período
 🛡️ Estudante de Cibersegurança
 ✈️ Auxiliar de Operações Aeroportuárias
 📍 Teresina, PI
